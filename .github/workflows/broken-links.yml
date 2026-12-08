@@ -49,4 +49,4 @@ jobs:
         with:
           fail: true
           # Layouts contain unresolved Liquid URLs; broken-links-site.yml checks their rendered output.
-          args: --user-agent 'curl/7.54' --exclude-path _layouts --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
+          args: --timeout 60 --max-retries 3 --user-agent 'curl/7.54' --exclude-path _layouts --exclude-path README.md --exclude-path _pages/404.md --exclude-path _pages/blog.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
