@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-misc",
+          title: "misc.",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/misc/";
+          },
         },{id: "news-i-was-awarded-an-honorable-mention-for-the-2023-nsf-grfp",
           title: 'I was awarded an Honorable Mention for the 2023 NSF GRFP!',
           description: "",
@@ -87,6 +94,15 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-happy-to-have-been-selected-as-one-of-eight-rising-stars-at-nerc-2026",
           title: 'Happy to have been selected as one of eight Rising Stars at NERC...',
+          description: "",
+          section: "News",},{id: "news-selected-as-a-top-reviewer-for-neurips-top-8-10-of-all-reviewers",
+          title: 'Selected as a “Top Reviewer” for NeurIPS (top 8–10% of all reviewers).',
+          description: "",
+          section: "News",},{id: "news-i-gave-talks-at-the-mila-robot-learning-seminar-and-nikolai-matni-s-group-at-the-university-of-pennsylvania",
+          title: 'I gave talks at the MILA Robot Learning Seminar and Nikolai Matni’s group...',
+          description: "",
+          section: "News",},{id: "news-new-preprint-crashtransfer-we-transfer-unsafe-interactions-from-dashcam-crash-footage-into-reusable-simulation-scenarios-for-evaluating-autonomous-vehicle-safety",
+          title: 'New preprint: CrashTransfer! We transfer unsafe interactions from dashcam crash footage into reusable...',
           description: "",
           section: "News",},{
         id: 'social-email',
