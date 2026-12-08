@@ -1,2 +1,8 @@
 linkedin.com
 reddit.com
+
+# These specific public pages reject automated link-checker requests (401/403).
+^https://ai4all\.princeton\.edu/?$
+^https://ece\.princeton\.edu/people/jaime-fernandez-fisac/?$
+^https://mae\.princeton\.edu/people/naomi-ehrich-leonard/?$
+^https://unsplash\.com/?$

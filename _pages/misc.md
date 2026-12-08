@@ -12,15 +12,15 @@ Outside of the lab, I enjoy b-boying.
 
 <div class="row mt-4">
   <div class="col-md-6 mb-4">
-    <video controls playsinline preload="metadata" aria-label="B-boying video 1" poster="{{ '/assets/video/bboying-1-poster.jpg' | relative_url }}" style="display: block; width: 100%; height: auto; border-radius: 8px;">
-      <source src="{{ '/assets/video/bboying-1.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support embedded video. <a href="{{ '/assets/video/bboying-1.mp4' | relative_url }}">Download the video</a>.
+    <video controls playsinline preload="metadata" aria-label="B-boying video 1" poster="../assets/video/bboying-1-poster.jpg" style="display: block; width: 100%; height: auto; border-radius: 8px;">
+      <source src="../assets/video/bboying-1.mp4" type="video/mp4">
+      Your browser does not support embedded video. <a href="../assets/video/bboying-1.mp4">Download the video</a>.
     </video>
   </div>
   <div class="col-md-6 mb-4">
-    <video controls playsinline preload="metadata" aria-label="B-boying video 2" poster="{{ '/assets/video/bboying-2-poster.jpg' | relative_url }}" style="display: block; width: 100%; height: auto; border-radius: 8px;">
-      <source src="{{ '/assets/video/bboying-2.mp4' | relative_url }}" type="video/mp4">
-      Your browser does not support embedded video. <a href="{{ '/assets/video/bboying-2.mp4' | relative_url }}">Download the video</a>.
+    <video controls playsinline preload="metadata" aria-label="B-boying video 2" poster="../assets/video/bboying-2-poster.jpg" style="display: block; width: 100%; height: auto; border-radius: 8px;">
+      <source src="../assets/video/bboying-2.mp4" type="video/mp4">
+      Your browser does not support embedded video. <a href="../assets/video/bboying-2.mp4">Download the video</a>.
     </video>
   </div>
 </div>
